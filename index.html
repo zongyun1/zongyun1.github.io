@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yun Zong</title>
+  <meta name="description" content="Yun Zong — Robotics MS student at the University of Minnesota.">
+  <link rel="icon" href="yun.jpg">
+  <style>
+    :root {
+      --bg: #fdfdfc; --fg: #1d1d1f; --muted: #6b6b70; --line: #e6e6e3; --accent: #7a0019;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #151517; --fg: #ececee; --muted: #9a9aa2; --line: #2b2b30; --accent: #ffcc33; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 64px 24px 80px; }
+    header { display: flex; gap: 28px; align-items: center; margin-bottom: 48px; }
+    header img { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; flex: none; }
+    h1 { font-size: 2.2rem; margin: 0 0 4px; letter-spacing: -0.02em; }
+    .tagline { color: var(--muted); margin: 0 0 12px; }
+    .links a { margin-right: 16px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h2 {
+      font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted);
+      border-bottom: 1px solid var(--line); padding-bottom: 6px; margin: 44px 0 18px;
+    }
+    .item { margin-bottom: 22px; }
+    .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .row strong { font-weight: 600; }
+    .when { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
+    .sub { color: var(--muted); font-size: 0.95rem; }
+    ul { margin: 6px 0 0; padding-left: 20px; }
+    li { margin: 2px 0; }
+    .skills p { margin: 4px 0; }
+    .skills span { color: var(--muted); display: inline-block; min-width: 92px; }
+    footer { margin-top: 56px; color: var(--muted); font-size: 0.85rem; }
+    @media (max-width: 560px) {
+      header { flex-direction: column; text-align: center; }
+      .links a { margin: 0 8px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="yun.jpg" alt="Portrait of Yun Zong">
+    <div>
+      <h1>Yun Zong</h1>
+      <p class="tagline">MS in Robotics · University of Minnesota</p>
+      <p class="links">
+        <a href="mailto:zong0043@umn.edu">Email</a>
+        <a href="https://github.com/zongyun1">GitHub</a>
+        <a href="https://www.linkedin.com/in/yun-zong-540844383/">LinkedIn</a>
+      </p>
+    </div>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item">
+      <div class="row"><strong>University of Minnesota</strong><span class="when">Sep 2025 – Present</span></div>
+      <div class="sub">M.S. in Robotics</div>
+    </div>
+    <div class="item">
+      <div class="row"><strong>Guilin University of Electronic Technology</strong><span class="when">Jun 2025</span></div>
+      <div class="sub">B.S. in Computer Science · GPA 3.74</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <div class="item">
+      <strong>WebGraphEval</strong> <span class="sub">— NeurIPS 2025 Workshop</span>
+    </div>
+    <div class="item">
+      <strong>SegImgNet</strong> <span class="sub">— AAAI 2025 Workshop</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="item">
+      <div class="row"><strong>PathOn AI</strong><span class="when">Software Engineer</span></div>
+      <ul>
+        <li>Built a scalable Python evaluation framework covering 4,700+ web-agent trajectories.</li>
+        <li>Automated LLM judging pipelines reaching &gt;90% agreement with human labels.</li>
+        <li>Co-authored the NeurIPS 2025 Workshop paper WebGraphEval.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><strong>Lehigh University</strong><span class="when">Research Assistant</span></div>
+      <ul>
+        <li>Built a real-time ML diagnosis pipeline for retinal diseases (30 FPS).</li>
+        <li>Deployed on AWS EKS serving 1K+ daily requests at 99.9% uptime.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="item">
+      <strong>Digital Currency Exchange Platform</strong>
+      <ul>
+        <li>GoZero microservices (20K+ TPS) with a Vue 3 + TradingView front end.</li>
+        <li>JWT auth, RBAC and wallet segregation for 100K+ users; Kubernetes on AWS EKS.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <strong>Social Media Feed System</strong>
+      <ul>
+        <li>Real-time updates over WebSockets for 100K+ concurrent users.</li>
+        <li>GraphQL APIs on a MongoDB + RabbitMQ backend.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <p><span>Languages</span> Python, C++, Java, Go, JavaScript, SQL</p>
+    <p><span>Frameworks</span> PyTorch, TensorFlow, Flask, Vue, GoZero, GraphQL</p>
+    <p><span>Data</span> PostgreSQL, MongoDB, Redis</p>
+    <p><span>Infra</span> AWS, Kubernetes, Docker</p>
+  </section>
+
+  <footer>© 2026 Yun Zong</footer>
+</main>
+</body>
+</html>
