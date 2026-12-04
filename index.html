@@ -4,24 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yun Zong</title>
-  <meta name="description" content="Yun Zong — Robotics MS student at the University of Minnesota.">
+  <meta name="description" content="Yun Zong — M.S. in Robotics at the University of Minnesota. Robot learning, manipulation and embodied AI.">
   <link rel="icon" href="yun.jpg">
   <style>
     :root {
-      --bg: #fdfdfc; --fg: #1d1d1f; --muted: #6b6b70; --line: #e6e6e3; --accent: #7a0019;
+      --bg: #fdfdfc; --fg: #1d1d1f; --muted: #6b6b70; --line: #e6e6e3; --accent: #7a0019; --tag: #f3efe6;
     }
     @media (prefers-color-scheme: dark) {
-      :root { --bg: #151517; --fg: #ececee; --muted: #9a9aa2; --line: #2b2b30; --accent: #ffcc33; }
+      :root { --bg: #151517; --fg: #ececee; --muted: #9a9aa2; --line: #2b2b30; --accent: #ffcc33; --tag: #24242a; }
     }
     * { box-sizing: border-box; }
     body {
       margin: 0; background: var(--bg); color: var(--fg);
       font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     }
-    main { max-width: 760px; margin: 0 auto; padding: 64px 24px 80px; }
-    header { display: flex; gap: 28px; align-items: center; margin-bottom: 48px; }
-    header img { width: 128px; height: 128px; border-radius: 50%; object-fit: cover; flex: none; }
-    h1 { font-size: 2.2rem; margin: 0 0 4px; letter-spacing: -0.02em; }
+    main { max-width: 780px; margin: 0 auto; padding: 64px 24px 80px; }
+    header { display: flex; gap: 32px; align-items: center; margin-bottom: 28px; }
+    header img { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; flex: none; }
+    h1 { font-size: 2.2rem; margin: 0 0 2px; letter-spacing: -0.02em; }
     .tagline { color: var(--muted); margin: 0 0 12px; }
     .links a { margin-right: 16px; }
     a { color: var(--accent); text-decoration: none; }
@@ -30,19 +30,31 @@
       font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted);
       border-bottom: 1px solid var(--line); padding-bottom: 6px; margin: 44px 0 18px;
     }
-    .item { margin-bottom: 22px; }
+    .item { margin-bottom: 24px; }
     .row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
     .row strong { font-weight: 600; }
     .when { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
     .sub { color: var(--muted); font-size: 0.95rem; }
     ul { margin: 6px 0 0; padding-left: 20px; }
-    li { margin: 2px 0; }
+    li { margin: 3px 0; }
+    .pub { margin-bottom: 22px; }
+    .pub .title { font-weight: 600; }
+    .pub .authors, .pub .venue { font-size: 0.95rem; }
+    .pub .venue { color: var(--muted); font-style: italic; }
+    .pub .note { color: var(--muted); font-size: 0.85rem; }
+    .pub .btns a {
+      display: inline-block; font-size: 0.8rem; padding: 1px 10px; margin: 6px 6px 0 0;
+      border: 1px solid var(--line); border-radius: 999px;
+    }
+    .pub .btns a:hover { text-decoration: none; border-color: var(--accent); }
+    .badge { font-size: 0.75rem; background: var(--tag); color: var(--fg); padding: 1px 8px; border-radius: 4px; margin-left: 6px; font-style: normal; }
     .skills p { margin: 4px 0; }
-    .skills span { color: var(--muted); display: inline-block; min-width: 92px; }
+    .skills span { color: var(--muted); display: inline-block; min-width: 140px; }
     footer { margin-top: 56px; color: var(--muted); font-size: 0.85rem; }
     @media (max-width: 560px) {
       header { flex-direction: column; text-align: center; }
       .links a { margin: 0 8px; }
+      .skills span { display: block; }
     }
   </style>
 </head>
@@ -52,7 +64,7 @@
     <img src="yun.jpg" alt="Portrait of Yun Zong">
     <div>
       <h1>Yun Zong</h1>
-      <p class="tagline">MS in Robotics · University of Minnesota</p>
+      <p class="tagline">M.S. in Robotics · University of Minnesota · Minneapolis, MN</p>
       <p class="links">
         <a href="mailto:zong0043@umn.edu">Email</a>
         <a href="https://github.com/zongyun1">GitHub</a>
@@ -62,70 +74,86 @@
   </header>
 
   <section>
-    <h2>Education</h2>
-    <div class="item">
-      <div class="row"><strong>University of Minnesota</strong><span class="when">Sep 2025 – Present</span></div>
-      <div class="sub">M.S. in Robotics</div>
-    </div>
-    <div class="item">
-      <div class="row"><strong>Guilin University of Electronic Technology</strong><span class="when">Jun 2025</span></div>
-      <div class="sub">B.S. in Computer Science · GPA 3.74</div>
-    </div>
+    <p>
+      I am an M.S. student in Robotics at the University of Minnesota and a research assistant in the
+      Embodied AGI Lab at UMass Amherst, advised by Prof. Chuang Gan.
+      My research interests include <strong>robot learning, robotic manipulation, embodied AI,
+      vision–language–action models, world models,</strong> and <strong>learning from human interaction</strong>.
+    </p>
   </section>
 
   <section>
     <h2>Publications</h2>
-    <div class="item">
-      <strong>WebGraphEval</strong> <span class="sub">— NeurIPS 2025 Workshop</span>
+    <div class="pub">
+      <div class="title">HARP-Bench: Benchmarking Robot Manipulation Around Active Humans</div>
+      <div class="authors">Qinhong Zhou*, <strong>Riley Zong*</strong>, Chunru Lin, Diyi Hu, Shivraj Singh Bhatti, Hongxin Zhang, Lin Qiu, Hanqing Zeng, Chuang Gan</div>
+      <div class="venue">Conference on Robot Learning (CoRL), 2026</div>
+      <div class="note">* Equal contribution</div>
+      <div class="btns">
+        <a href="https://arxiv.org/abs/2611.11123">Paper</a>
+        <a href="https://harp-bench.vercel.app/">Project</a>
+        <a href="https://github.com/UMass-Embodied-AGI/harp">Code</a>
+      </div>
     </div>
-    <div class="item">
-      <strong>SegImgNet</strong> <span class="sub">— AAAI 2025 Workshop</span>
+    <div class="pub">
+      <div class="title">SegImgNet: Segmentation-Guided Dual-Branch Network for Retinal Disease Diagnoses</div>
+      <div class="authors">Xinwei Luo, Songlin Zhao, <strong>Yun Zong</strong>, Yong Chen, Gui-Shuang Ying, Lifang He</div>
+      <div class="venue">Proceedings of the 2025 AAAI Spring Symposium Series, pp. 19–24</div>
+      <div class="btns">
+        <a href="https://ojs.aaai.org/index.php/AAAI-SS/article/download/35547/37702">Paper</a>
+      </div>
+    </div>
+    <div class="pub">
+      <div class="title">WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation</div>
+      <div class="authors">Yaoyao Qian, Yuanli Wang, Jinda Zhang, <strong>Yun Zong</strong>, Meixu Chen, Hanhan Zhou, Jindan Huang, Yifan Zeng, Xinyu Hu, Chan Hee Song, Danqing Zhang</div>
+      <div class="venue">NeurIPS 2025 Workshop on Multi-Turn Interactions in Large Language Models</div>
+      <div class="btns">
+        <a href="https://arxiv.org/abs/2510.19205">Paper</a>
+      </div>
     </div>
   </section>
 
   <section>
-    <h2>Experience</h2>
+    <h2>Research Experience</h2>
     <div class="item">
-      <div class="row"><strong>PathOn AI</strong><span class="when">Software Engineer</span></div>
+      <div class="row"><strong>University of Massachusetts Amherst, Embodied AGI Lab</strong><span class="when">Feb. 2026 – Present</span></div>
+      <div class="sub">Research Assistant · Advisor: Chuang Gan</div>
       <ul>
-        <li>Built a scalable Python evaluation framework covering 4,700+ web-agent trajectories.</li>
-        <li>Automated LLM judging pipelines reaching &gt;90% agreement with human labels.</li>
-        <li>Co-authored the NeurIPS 2025 Workshop paper WebGraphEval.</li>
+        <li>Co-led HARP-Bench, a benchmark for robot manipulation around active humans; shared first author of the CoRL 2026 paper.</li>
+        <li>Designed 25 long-horizon manipulation tasks across four interaction settings: cueing, interruption, contribution and co-presence.</li>
+        <li>Built a Genesis simulation environment with 147 object assets and 46 human avatar appearances, with human motion generated via inverse kinematics and event-triggered interactions.</li>
+        <li>Developed multimodal trajectory-generation and evaluation pipelines; integrated and benchmarked the π<sub>0</sub> and π<sub>0.5</sub> vision–language–action policies alongside imitation-learning baselines.</li>
+        <li>Extending HARP-Bench to mobile manipulation with RoboCasa365, and designed a physical safety harness for real-world human–robot interaction experiments.</li>
       </ul>
     </div>
     <div class="item">
-      <div class="row"><strong>Lehigh University</strong><span class="when">Research Assistant</span></div>
+      <div class="row"><strong>Lehigh University, Medical AI Research (MAIR) Lab</strong><span class="when">May 2024 – Jan. 2025</span></div>
+      <div class="sub">Research Assistant</div>
       <ul>
-        <li>Built a real-time ML diagnosis pipeline for retinal diseases (30 FPS).</li>
-        <li>Deployed on AWS EKS serving 1K+ daily requests at 99.9% uptime.</li>
+        <li>Developed SegImgNet for retinal disease classification, a dual-branch architecture combining retinal image features with segmentation-guided representations.</li>
+        <li>Implemented and evaluated the framework on retinal imaging datasets to study how segmentation guidance affects disease classification.</li>
       </ul>
     </div>
   </section>
 
   <section>
-    <h2>Projects</h2>
+    <h2>Education</h2>
     <div class="item">
-      <strong>Digital Currency Exchange Platform</strong>
-      <ul>
-        <li>GoZero microservices (20K+ TPS) with a Vue 3 + TradingView front end.</li>
-        <li>JWT auth, RBAC and wallet segregation for 100K+ users; Kubernetes on AWS EKS.</li>
-      </ul>
+      <div class="row"><strong>University of Minnesota</strong><span class="when">Sept. 2025 – Present</span></div>
+      <div class="sub">M.S. in Robotics · GPA 3.778/4.000</div>
     </div>
     <div class="item">
-      <strong>Social Media Feed System</strong>
-      <ul>
-        <li>Real-time updates over WebSockets for 100K+ concurrent users.</li>
-        <li>GraphQL APIs on a MongoDB + RabbitMQ backend.</li>
-      </ul>
+      <div class="row"><strong>Guilin University of Electronic Technology</strong><span class="when">Sept. 2021 – May 2025</span></div>
+      <div class="sub">B.S. in Computer Science</div>
     </div>
   </section>
 
   <section class="skills">
-    <h2>Skills</h2>
-    <p><span>Languages</span> Python, C++, Java, Go, JavaScript, SQL</p>
-    <p><span>Frameworks</span> PyTorch, TensorFlow, Flask, Vue, GoZero, GraphQL</p>
-    <p><span>Data</span> PostgreSQL, MongoDB, Redis</p>
-    <p><span>Infra</span> AWS, Kubernetes, Docker</p>
+    <h2>Technical Skills</h2>
+    <p><span>Programming</span> Python, C++, C, Java, SQL, JavaScript</p>
+    <p><span>Machine learning</span> PyTorch, TensorFlow, scikit-learn, OpenCV</p>
+    <p><span>Robotics</span> Genesis, MuJoCo, ROS, inverse kinematics, robot manipulation, imitation learning, mobile manipulation, simulation-based learning</p>
+    <p><span>Infrastructure</span> Docker, AWS, Kubernetes, Git</p>
   </section>
 
   <footer>© 2026 Yun Zong</footer>
